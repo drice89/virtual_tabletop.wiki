@@ -11,3 +11,4 @@
 ## Technical Challenges
 * Using Heroku
 * Making the grid overlay and UI seamless
+* Dealing with board images that have boarders
