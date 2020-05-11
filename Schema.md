@@ -2,7 +2,6 @@
 ## User
 * displayName
 * email - unique: true
-* sessionToken
 * profilePicture
 * passwordDigest
 * games: [
