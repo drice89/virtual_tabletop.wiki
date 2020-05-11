@@ -1,15 +1,17 @@
 Virtual Tabletop - an online tabletop game experience
 
-## 1. New account creation, login, and guest/demo login (1 day, 6/10/20)
-   * Users can sign up, sign in, log out
-   * Users can use a demo login to try the site
-   * Users can't use certain features without logging in 
-## 2. Hosting on Heroku (.5 day, 10/11/20)
-   * Production version of the site hosted on Heroku
-## 3. Add board (grid and underlying images (1 day, 5/11/20)
-  * User can add board image
-  * User can increase or decrease the area of the grid to match the background image
-  * Allow user to change grid border color
+## 1. New account creation, login, and guest/demo login (1 day, 5/10/20)
+   * Users can sign up, sign in, log out - Steven Touba, Dillon Rice
+   * Users can use a demo login to try the site - Dillon Rice
+   * Users can't use certain features without logging in - Steven Touba
+   * Redux implementation - Dias Iskrayev
+## 2. Add board (grid and underlying images (1 day, 5/10/20)
+  * User can add board image - Wayne Su
+  * Game menu and background is functional - Wayne Su
+  * User can increase or decrease the area of the grid to match the background image - Dias Iskrayev
+  * User can lock the grid to image ratio - Wayne Su
+## 3. Hosting on Heroku (.5 day, 10/11/20)
+   * Production version of the site hosted on Heroku - Dillon Rice
 ## 4. User can add, change, remove game tokens or pieces to the board and move them around the grid. (1 day, 5/12/20)
   * game state is saved (posted) to the db after every change to the board
   * User can modify token properties like size
