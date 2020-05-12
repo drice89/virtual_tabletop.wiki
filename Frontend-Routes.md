@@ -1,7 +1,7 @@
 frontend routes
 
 /
-splash
+* splash
 
 /login
 
