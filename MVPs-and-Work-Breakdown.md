@@ -17,7 +17,7 @@ Virtual Tabletop - an online tabletop game experience
   * User can modify token properties like size - Wayne Su
   * Token is draggable on the board and will snap to grid - Dias Iskrayev
   * Token is highlighted when it is moved - Dias Iskrayev
-## 4. Multiple users can join the game and see it update in real time. (1 day, 5/12/20)
+## 5. Multiple users can join the game and see it update in real time. (1 day, 5/12/20)
   * Multiple users can subscribe to the game at the same time - Wayne Su
   * When a user changes the board state it is broadcast to everyone who is subscribed - Wayne Su, Steven Touba
   * Users can use a chat UI to send messages to the group. - Dias Iskrayev, Dillon Rice
